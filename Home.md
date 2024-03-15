@@ -16,7 +16,7 @@ The game starts with a little window greeting the player(s). The text slowly fil
 
 ## Menus & Prompts & Input Validation
 
-All menus generally list all the options and actions you can perform with their brief descriptions. One important nuance here is that the player needs to enter options as plain texts, while some might expect it to listen for key presses. For consistency reasons, we have grouped texts into four categories in terms of their purpose:
+All menus generally list all the options and actions you can perform with their brief descriptions. One important nuance is that the player needs to enter options as plain texts, while some might expect it to listen for key presses. For consistency reasons, we have grouped texts into four categories in terms of their purpose:
 
 * `#` - Preceeds a comment or a block of info.
 * `>` - Preceeds a prompt and then user input.
@@ -33,7 +33,7 @@ The program will try to validate every possible user input and print an error me
 
 ## Grid Size
 
-In a conventional Tic Tac Toe, the board is only 3 by 3. Since this is a quite common feature to implement, we decided to have it as well. Entering the option `D` shows the current dimensions of the board and enables you to customize the grid size in any way you want. Entering one integer `n` creates a board of size `n` by `n`, but you can set dimensions separately as well by entering two numbers `n` and `m`. Entering no values applies no changes and simply takes the player back to the menu.
+In a conventional Tic Tac Toe, the board is only 3 by 3. Since this is a quite common feature to implement, we decided to have it as well. Entering the option `D` shows the current dimensions of the board and enables you to customize the grid size in any way you want. Entering one integer `n` creates a board of size `n` by `n`, but players can also set dimensions separately by entering two numbers `n` and `m`. Entering no values applies no changes and simply takes the player back to the menu.
 
 ---
 ![Grid Size](https://github.com/alphaanar/console-tic-tac-toe-plus/blob/main/res/resize-grid.png)
@@ -61,11 +61,12 @@ In the original game, we had `X` and `O` to represent two players, but with the 
 
 ## Miscellaneous
 
-Options `M` and `C` are used to switch the theme and clear the console, respectively. Switching the theme might sound fancy but all it does is to invert the colors of the console so that white appears black and vice versa. Clearing the console can be useful when there are too many logged texts or error messages on the screen and you want to get rid of clutter.
+Options `M` and `C` are used to switch the theme and clear the console, respectively. Switching the theme might sound fancy but all it does is to invert the colors of the console so that white appears black and vice versa. Clearing the console can be useful when there are too many logged texts or error messages on the screen.
 
 ## Gameplay
 
 After entering the option `P`, the game will immediately start and a bunch of things will appear on the screen:
+
 1. Win condition & Move count: This is to remind players how many identical symbols in a row count as a win and how many moves overall were performed.
 2. List of auxiliary actions:
     * In cases of mishap, you can enter `Z` to undo the most recent moves until the move count reaches 0 again.
@@ -75,7 +76,7 @@ After entering the option `P`, the game will immediately start and a bunch of th
 4. Player list: This list contains all players' symbols and shows whose turn it is with a rotating indicator.
 5. Input line: Players can enter either the coordinates of a new move or one of the options for auxiliary actions.
 
-When a player enters the coordinates that they want to mark, the corresponding cell on the grid will be annotated with `#` at first. At this point, the game awaits a confirmation from the player that this is the cell they indeed want to choose. To confirm a move, players need to enter blank again, and only then the cell with `#` on the grid will be shown as the player's symbol. However, instead of confirming the move, the player can also re-enter other coordinates to place `#` on another cell if they made a typo or changed their mind.
+When a player enters the coordinates they want to mark, the corresponding cell on the grid will be annotated with `#` at first. At this point, the game awaits a confirmation from the player that this is the cell they indeed want to choose. To confirm a move, players need to enter blank again, and only then the cell with `#` on the grid will be shown as the player's symbol. However, instead of confirming the move, the player can re-enter other coordinates to place `#` on another cell if they made a typo or changed their mind.
 
 ---
 ![Gameplay](https://github.com/alphaanar/console-tic-tac-toe-plus/blob/main/res/gameplay.png)
